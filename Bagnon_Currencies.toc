@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Bagnon Currencies
+## Author: Bagnon_Currencies
+## Notes: Currency tracker display for Bagnon
+## RequiredDeps: Bagnon
+## SavedVariablesPerCharacter: BagnonCurrenciesSettings
+## Version: 1.0.0
+
+main.lua
+components\currencySelector.lua
+components\currencyFrame.lua
