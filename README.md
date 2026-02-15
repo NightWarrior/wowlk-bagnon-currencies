@@ -26,18 +26,26 @@ A companion addon for Bagnon that adds a currency tracker display to your bags.
 
 ## Testing Checklist
 
-- [ ] Addon loads without errors
-- [ ] "Currencies" text appears in bottom right of bag
-- [ ] Clicking opens popup window above the text
-- [ ] Popup shows list of currencies with checkboxes
-- [ ] Can select/deselect currencies (max 3)
-- [ ] Selected currencies display correctly
-- [ ] Icons and amounts are correct
-- [ ] Settings persist after /reload
+- [x] Addon loads without errors
+- [x] "Currencies" text appears in bottom right of bag
+- [x] Clicking opens popup window above the text
+- [x] Popup shows list of currencies with checkboxes
+- [x] Can select/deselect currencies (max 3)
+- [x] Selected currencies display correctly
+- [x] Icons and amounts are correct
+- [x] Settings persist after /reload
+
+## Feedback Fixes Completed
+
+- Fixed stale/overlapping currency render after deselecting currencies
+- Restored 4th+ stacked selection behavior (row + checkbox interactions)
+- Stabilized selector popup anchoring when currency display width changes
+- Added subtle per-currency group background/border for cleaner spacing
+- Tuned text/icon vertical alignment based on in-game feedback
 
 ## Known Issues
 
-None yet - awaiting user testing feedback!
+No open issues from the latest feedback pass.
 
 ## Version
 
